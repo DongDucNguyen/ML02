@@ -1,0 +1,4 @@
+numpy>=2.5,<2.6
+scikit-learn>=1.9,<2.0
+matplotlib>=3.11,<3.12
+jupyter>=1.1,<2.0

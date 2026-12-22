@@ -1,0 +1,2 @@
+threshold,precision,recall,f1,cost,tn,fp,fn,tp,accuracy
+0.4,1.0,1.0,1.0,0,23,0,0,12,1.0

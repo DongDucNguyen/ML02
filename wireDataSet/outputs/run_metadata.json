@@ -1,0 +1,15 @@
+{
+  "dataset": "UCI Wine",
+  "source": "https://archive.ics.uci.edu/ml/machine-learning-databases/wine/wine.data",
+  "split": "60% train / 20% validation / 20% test; deterministic stratified allocation",
+  "scaler": "StandardScaler fit on train only",
+  "numpy_optimizer": "full-batch GD, lr=0.10, iterations=5000, L2=0.01",
+  "threshold_positive_class": 1,
+  "cost": "FN=5, FP=1",
+  "selected_threshold": 0.4,
+  "comparison_engine": "NumPy fallback (policy blocked scikit-learn DLLs)",
+  "versions": {
+    "numpy": "2.5.3",
+    "scikit_learn": "unavailable"
+  }
+}

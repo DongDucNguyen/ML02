@@ -1,0 +1,4 @@
+measure,loss
+initial train objective,0.6931471805599453
+final train objective,0.013030674251246316
+validation objective,0.030800891793502035
